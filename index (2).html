@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Simple Site</title>
+  <meta name="description" content="A simple website deployed on Vercel via GitHub." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">MySite</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#contact">Contact</a>
+        <button id="theme-toggle" aria-label="Toggle dark mode">🌓</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container">
+        <h1>Hello, world 👋</h1>
+        <p>This is a simple website, deployed on Vercel straight from GitHub.</p>
+        <a href="#contact" class="btn">Get in touch</a>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About</h2>
+        <p>
+          Replace this text with a short description of yourself, your project,
+          or your business. Keep it clear and friendly.
+        </p>
+      </div>
+    </section>
+
+    <section id="features" class="section alt">
+      <div class="container">
+        <h2>Features</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>⚡ Fast</h3>
+            <p>Static files served from Vercel's global edge network.</p>
+          </article>
+          <article class="card">
+            <h3>🔄 Auto-deploy</h3>
+            <p>Every push to GitHub triggers a fresh deployment.</p>
+          </article>
+          <article class="card">
+            <h3>📱 Responsive</h3>
+            <p>Looks good on phones, tablets, and desktops.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>Say hello at <a href="mailto:you@example.com">you@example.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> MySite. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+  <!-- Chat BEGIN -->
+  <script>var APNW={s:{"id":"VlFKVA8EClc","src":"https:\/\/s022-067.apntelecom.co"}};
+  (function(d,e,s){if(d.getElementById("apn-w"))return;a=d.createElement(e);m=d.getElementsByTagName(e)[0];a.async=1;a.id="apn-w";a.src=s;m.parentNode.insertBefore(a,m)})
+  (document,"script","https://s022-067.apntelecom.co/chat/js/widget.js?v=62be9273");</script>
+  <!-- END -->
+</body>
+</html>
